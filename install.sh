@@ -14,6 +14,11 @@ Host *
 EOF
 fi
 
+# Prompt
+if (grep -q Ubuntu /etc/os-release) && (! which starship &>/dev/null) ; then
+    (curl -fsSL https://starship.rs/install.sh | sudo sh -s -- -y) > /dev/null
+fi
+
 # RC files
 cd "$HOME"
 ln -sf "$ZSH/zshenv" .zshenv
