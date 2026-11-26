@@ -78,7 +78,7 @@ function ssh() {
     if [ -t 0 ] && [ "$TERM" = "xterm-kitty" ] && [ -z "${SSH_CLIENT:-}" ] && which kitty >/dev/null ; then
         $CAF kitty +kitten ssh "$@"
     else
-        $CAF =ssh "$@"
+        $CAF /usr/bin/ssh "$@"
     fi
 }
 
