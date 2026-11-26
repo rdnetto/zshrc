@@ -43,3 +43,4 @@ fi
 
 [ -f ~/.config/nvim/profile ] || (cd ~/.config/nvim && ./install.sh "${VIM_PROFILE:-light}")
 
+$ZSH/install-tools.sh
