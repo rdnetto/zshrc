@@ -14,10 +14,9 @@ Host *
 EOF
 fi
 
-# Prompt
-if (grep -q Ubuntu /etc/os-release) && (! which starship &>/dev/null) ; then
-    (curl -fsSL https://starship.rs/install.sh | sudo sh -s -- -y) > /dev/null
-fi
+
+# Needed for Neovim, etc.
+$ZSH/install-tools.sh
 
 # RC files
 cd "$HOME"
@@ -42,5 +41,3 @@ if ! [ -d ~/.config/.git ]; then
 fi
 
 [ -f ~/.config/nvim/profile ] || (cd ~/.config/nvim && ./install.sh "${VIM_PROFILE:-light}")
-
-$ZSH/install-tools.sh
