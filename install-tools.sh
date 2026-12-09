@@ -1,5 +1,5 @@
 #!/bin/bash
-set -e
+set -exuo pipefail
 
 if grep -q Ubuntu /etc/os-release ; then
     sudo apt install -y -o Dpkg::Options::="--force-overwrite" \

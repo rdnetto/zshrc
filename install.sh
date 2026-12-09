@@ -1,5 +1,5 @@
 #!/bin/bash
-set -e
+set -euxo pipefail
 
 ZSH="$(dirname "$(realpath "$0")")"
 pushd "$ZSH" >/dev/null
